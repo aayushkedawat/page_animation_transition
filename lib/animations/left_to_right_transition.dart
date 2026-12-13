@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:page_animation_transition/page_animation_interface.dart';
 
 /// Slides the new page in from the left edge of the screen.

@@ -53,3 +53,11 @@
 * Added dartdoc comments to every public class, field, constructor, and
   method, and enabled the `public_member_api_docs` lint to keep future
   public API documented — fixes pub.dev's dartdoc coverage score
+## 1.1.2
+
+* Replaced the `package:flutter/material.dart` imports in the library with
+  `package:flutter/widgets.dart`. The Material library bundled with the
+  Flutter SDK is deprecated as of Flutter 3.47 (in favor of the `material_ui`
+  package), which caused deprecation notices in pub.dev's static analysis.
+  The package only ever used widgets-layer APIs, so there is no behavior or
+  API change and no new dependency
