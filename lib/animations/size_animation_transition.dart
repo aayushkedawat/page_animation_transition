@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:page_animation_transition/page_animation_interface.dart';
 
 /// Expands the new page into view along an axis, growing from 0 size to

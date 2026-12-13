@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Defines a page transition animation that [PageAnimationTransition] and
 /// [PageAnimationTransitionPage] can use to animate a route in and out.

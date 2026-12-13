@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:page_animation_transition/page_animation_interface.dart';
 
 /// A [Page] variant of [PageAnimationTransition] for use with Navigator 2.0 /
@@ -125,7 +125,8 @@ class _PageAnimationTransitionPageRoute<T> extends PageRoute<T> {
   @override
   Widget buildPage(BuildContext context, Animation<double> animation,
           Animation<double> secondaryAnimation) =>
-      Semantics(scopesRoute: true, explicitChildNodes: true, child: _page.child);
+      Semantics(
+          scopesRoute: true, explicitChildNodes: true, child: _page.child);
 
   @override
   Widget buildTransitions(BuildContext context, Animation<double> animation,
@@ -140,7 +141,7 @@ class _PageAnimationTransitionPageRoute<T> extends PageRoute<T> {
       curve: _page.curve,
       reverseCurve: _page.reverseCurve ?? _page.curve,
     );
-    return _page.pageAnimationType.animate(
-        context, curvedAnimation, curvedSecondaryAnimation, child);
+    return _page.pageAnimationType
+        .animate(context, curvedAnimation, curvedSecondaryAnimation, child);
   }
 }

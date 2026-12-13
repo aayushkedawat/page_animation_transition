@@ -1,6 +1,6 @@
 library page_animation_transition;
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:page_animation_transition/page_animation_interface.dart';
 
 export 'package:page_animation_transition/page_animation_interface.dart';
